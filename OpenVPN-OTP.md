@@ -1,0 +1,1 @@
+This page describes how the OpenVPN set up script deals with authentication using One Time Password.
